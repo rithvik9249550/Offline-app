@@ -1,0 +1,6 @@
+{
+  "name": "Better Everyday",
+  "description": "Offline-first personal fitness, bodybuilding, nutrition, and recovery tracker with Liquid Glass design and gyroscope reflections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
