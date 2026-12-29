@@ -3,7 +3,7 @@ name: Build installable APK
 on:
   push:
     branches:
-      - copilot/installable-apk
+      - copilot/**
 
 permissions:
   contents: read
@@ -17,6 +17,9 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
       - name: Install Android SDK platform
         run: sdkmanager "platforms;android-37" "build-tools;37.0.0"
       - name: Create debug signing key
